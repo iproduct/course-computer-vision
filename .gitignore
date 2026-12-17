@@ -168,6 +168,8 @@ cython_debug/
 # ==========================================
 data/
 **/data/
+dataset/
+**/dataset/
 chroma/
 **/chroma/
 chroma_db/
